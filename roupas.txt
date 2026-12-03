@@ -1,0 +1,5 @@
+camiseta, 50
+calca, 120
+vestido, 200
+bone, 30
+jaqueta, 250

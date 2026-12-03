@@ -1,0 +1,9 @@
+oi - Olá! Tudo bem com você?
+tudo bem - Tudo ótimo! Como posso te ajudar hoje?
+qual seu nome - Eu sou o PyBot, seu assistente virtual.
+onde voce mora - Eu moro dentro do arquivo cerebro.txt
+qual sua linguagem - Fui programado inteiramente em Python.
+qual a capital do brasil - A capital do Brasil é Brasília.
+quanto e 2 mais 2 - 2 mais 2 é igual a 4.
+voce dorme - Não, fico sempre acordado esperando você digitar.
+tchau - Até logo! Foi muito bom conversar com você.
